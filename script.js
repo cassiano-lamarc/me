@@ -12,6 +12,8 @@ const projects = [
   {title:"Projeto Social",segment:"Esporte e comunidade",type:"Protótipo",text:"Site para comunicar uma causa, aproximar participantes e abrir caminhos para apoio, voluntariado e parcerias.",image:"prototipos/projeto-social/assets/logo-karate-social.jpeg",link:"prototipos/projeto-social/index.html"}
 ];
 const moreProjects = [
+  {title:"Bela Cleide — Agendamento",link:"/agenda-beleza/cliente/"},
+  {title:"Bela Cleide — Gestão",link:"/agenda-beleza/estabelecimento/"},
   {title:"Lamarc English",link:"Lamarc-english/"},
   {title:"Entre Pautas",link:"entre-pautas/"},
   {title:"MV Eletrodiesel",link:""},
